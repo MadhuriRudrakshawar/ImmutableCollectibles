@@ -1,0 +1,1624 @@
+/*
+  Style Sheet for Immutable Collectibles Website 
+  By Madhuri Rudrakshawar (Student ID - 22231579) - HDSDEV_JAN23
+  & Lisa Everard (Student ID - 22198598 ) - HDBC_JANBL
+*/
+
+/* Continuous Assessment 2 - Web Design and Client Side Scripting 
+ /*======== Immutable Collectible Website =========*/
+
+/* Font used - Montserrat Alternates  */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;1,100;1,600&display=swap");
+
+/*---------------------------------------------------------------------------*/
+/*Commom Styling elements for whole page*/
+/*---------------------------------------------------------------------------*/
+
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat Alternates", sans-serif;
+  text-decoration: none;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+/*---------------body styling--------------------*/
+body {
+  width: 100%;
+  background-color: #e7eaf6;
+}
+
+/*---------------Colours used--------------------*/
+:root {
+  --text-color: black;
+  --first-color: #e7eaf6;
+  --second-color: #a2a8d3;
+  --third-color: #38598b;
+  --forth-color: #113f67;
+  --border: 1px solid var(--forth-color);
+  --box-shadow: 0.5rem 0.5rem rgba(85, 109, 180, 0.1);
+}
+
+img {
+  width: 100%;
+}
+
+/*=============================================================================*/
+/*Page 1 : index.html styling */
+/*=============================================================================*/
+
+/*---------------------------------------------------------------------------*/
+/*Name of the website*/
+/*---------------------------------------------------------------------------*/
+
+.name h1 {
+  font-size: 60px;
+  font-weight: 600;
+  background-image: linear-gradient(to right, blue, red);
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  text-align: center;
+}
+
+/*---------------------------------------------------------------------------*/
+/*Navigation Bar Styling*/
+/*---------------------------------------------------------------------------*/
+
+/*---------------Navbar styling--------------------*/
+
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+  background: #e7eaf6;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+text-decoration: solid;
+}
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*---------------Navbar list--------------------*/
+
+#navbar li {
+  list-style: none;
+  padding: 0 20px;
+  position: relative;
+}
+
+/*---------------Navbar link tag--------------------*/
+
+#navbar li a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: #113f67;
+  transition: 0.3s ease;
+}
+
+/*---------------Navbar hover effect---------*/
+
+#navbar li a:hover {
+  color: blue;
+
+}
+
+/*---------------Navbar icon styling---------*/
+
+#navbar li a i {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/*---------------Hide elements in mobile size screen---------*/
+
+#mobile {
+  display: none;
+  align-items: center;
+}
+
+#close {
+  display: none;
+}
+
+
+/*---------------------------------------------------------------------------*/
+/*--Carousel/Slideshow styling --*/
+/*---------------------------------------------------------------------------*/
+
+/*--------------Carousel heading ---------*/
+
+.heading {
+  font-size: 2rem;
+  color: var(--black);
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  margin-top: 50px;
+}
+
+/*--------------Carousel background image ---------*/
+
+.home-bg {
+  background-color: var(--second-color);
+  width: 100%;
+
+  background-size: cover;
+  background-position: center;
+  height: 80%;
+}
+
+/*--------------Carousel text ---------*/
+
+.home-bg .home .slide {
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-bottom: 6rem;
+  padding-top: 2rem;
+  user-select: none;
+}
+
+.home-bg .home .slide .image {
+  flex: 0.5 0.5 30rem;
+}
+
+.home-bg .home .slide .image img {
+  height: 30rem;
+  width: 100%;
+  object-fit: contain;
+}
+
+/*--------------Carousel text styling---------*/
+
+.home-bg .home .slide .content {
+  flex: 0 1 30rem;
+}
+
+.home-bg .home .slide .content span {
+  font-size: 2rem;
+  color: red;
+}
+
+.home-bg .home .slide .content h3 {
+  margin-top: 1rem;
+  font-size: 4rem;
+  color: black;
+  text-transform: uppercase;
+}
+
+/*--------------Carousel Button ---------*/
+
+.home-bg .home .slide .content .btnSwiper {
+    background-color: var(--third-color);
+  color: white;
+  display: inline-block;
+  width: auto;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 5px;
+}
+
+
+.swiper-pagination-bullet-active {
+  /* background-color: black;*/
+  background-color: #113f67;
+}
+
+/*---------------------------------------------------------------------------*/
+/*Product display small carousel - Shop by category styling */
+/*---------------------------------------------------------------------------*/
+
+/*--------------Small Carousel container----------------*/
+.category .slide {
+  margin-bottom: 5rem;
+  box-shadow: var(--box-shadow);
+  border: var(--border);
+  text-align: center;
+  padding: 2rem;
+  background: var(--white);
+  border-radius: 0.5rem;
+
+}
+
+/*--------------Small Carousel hover effect----------------*/
+
+.category .slide:hover {
+  background-image: linear-gradient(#e7eaf6, #a2a8d3);
+}
+
+.category .slide:hover h3 {
+  color: var(--white);
+}
+
+/*--------------Small Carousel image----------------*/
+
+.category .slide img {
+  height: 7rem;
+  width: 100%;
+  object-fit: contain;
+  user-select: none;
+}
+
+/*--------------Small Carousel heading----------------*/
+
+.category .slide h3 {
+  font-size: 2rem;
+  color: var(--black);
+  user-select: none;
+}
+
+/*--------------Small Carousel link----------------*/
+
+a {
+  text-decoration: none;
+}
+
+/*--------------Small Carousel button----------------*/
+
+.btn {
+  border-radius: 0.5rem;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: var(--white);
+  cursor: pointer;
+  text-align: center;
+  background-color: white;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--black);
+}
+
+/*---------------------------------------------------------------------------------------------------------*/
+/*Banner 2 styling - Explore more*/
+/*---------------------------------------------------------------------------------------------------------*/
+
+.banner {
+  /* background-image: url("/images/images/back1.png");
+ height: 40vh;
+ background-size: cover;
+ background-position: center; */
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  background-color: #38598b;
+  margin: 40px 0 40px;
+}
+
+/*-------------Banner2 Heading---------------*/
+.banner h4 {
+  color: white;
+  font-size: 16px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 30px;
+  padding: 10px 0;
+}
+
+.banner h2 span {
+  color: red;
+}
+
+/*-------------Banner2 Button---------------*/
+
+.banner button {
+  font-size: 18px;
+  font-weight: 500;
+  padding: 10px 20px;
+  color: black;
+  background-color: var(--second-color);
+  border: 2px solid var(--first-color);
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.2s;
+}
+
+/*---------------------------------------------------------------------------*/
+/*Newsletter Styling*/
+/*---------------------------------------------------------------------------*/
+
+#newsletter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: 20% 30%;
+  background-color: var(--forth-color);
+  color: white;
+  padding: 5px;
+  padding: 40px 80px;
+}
+
+/*-------------Newsletter text----------*/
+#newsletter {
+  justify-content: space-between;
+
+}
+
+#newsletter h4 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--first-color);
+}
+
+#newsletter p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--second-color);
+}
+
+#newsletter p span {
+  color: red
+}
+
+/*-------------Newsletter form----------*/
+
+#newsletter .form {
+  display: flex;
+  width: 40%;
+}
+
+
+/*-------------Newsletter button----------*/
+
+#newsletter .signUpBtn {
+  background-color: var(--second-color);
+  white-space: nowrap;
+  border-radius: 5px;  
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+
+}
+
+/*-----------------------------------------------------------------*/
+/*Footer part styling*/
+/*-----------------------------------------------------------------*/
+
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 40px 80px;
+}
+
+/*---------------Footer text-----------------*/
+footer .col {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+/*---------------Footer text-----------------*/
+
+footer h4 {
+  font-size: 20px;
+  font-weight: 800;
+  padding-bottom: 20px;
+}
+
+footer p {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 9px 0;
+}
+
+/*---------------Footer links-----------------*/
+
+footer a {
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+/*---------------Footer icons-----------------*/
+footer .follow i {
+  cursor: pointer;
+  padding: 10px;
+  color: var(--forth-color);
+  transform: scale(3);
+  margin: 10px;
+
+}
+
+#secure {
+  padding: 10px;
+}
+
+
+/*---------------Footer icon hoover effect -----------------*/
+
+footer .follow i:hover,
+footer a:hover {
+  color: blue;
+}
+
+/*---------------Footer copyright-----------------*/
+
+footer .copyright {
+  width: 100%;
+  text-align: center;
+}
+
+/*-------------------------------------------------------------------------*/
+/*=============================================================================*/
+/*Page 2 : shopping.html styling */
+/*=============================================================================*/
+
+
+/*--------------------------------------------------------------------*/
+/* Products container styling*/
+/*-----------------------------------------------------------------*/
+
+.containerShop {
+  margin: auto;
+  width: 100%;
+  max-width: 1068px;
+  justify-content: flex-start;
+}
+
+/*---------------shopping bag icon-----------------*/
+
+#bagIcon {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/*---------------Shopping section-----------------*/
+
+.section {
+  padding: 4px 0 3px;
+}
+
+/*---------------Shopping heading-----------------*/
+
+.sectionHeading {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+/*---------------Shopping Products-----------------*/
+
+.shop {
+  margin-top: 5rem;
+  margin-left: 10rem;
+}
+
+.shopBox {
+  margin-top: 3rem;
+}
+
+/**/
+.shop-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, auto));
+  gap: 2rem;
+  justify-content: start;
+}
+
+/*--------------- Products styling-----------------*/
+
+.productBox {
+  position: relative;
+  border-radius: 0.9rem;
+  border: var(--border);
+}
+
+/*--------------- Products hover effect-----------------*/
+
+.productBox:hover {
+  background-image: linear-gradient(#e7eaf6, #a2a8d3);
+  padding: 10px;
+  border: 2px solid var(--text-color);
+  transition: 0.4s;
+}
+
+/*--------------- Products image-----------------*/
+
+.productImage {
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+  padding: 20px;
+}
+
+/*--------------- Products name-----------------*/
+
+.productName {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  margin-left: 1rem;
+  text-transform: uppercase;
+}
+
+/*--------------- Products price-----------------*/
+
+.price {
+  font-weight: 500;
+  margin-left: 1rem;
+  padding-bottom: 10px;
+}
+
+/*--------------- Products add cart button-----------------*/
+
+.addCart {
+  position: absolute;
+  color: white;
+  bottom: 10px;
+  right: 10px;
+  background: var(--third-color);
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 1rem;
+}
+
+/*---------------  add cart effect-----------------*/
+
+.addCart:hover {
+  background: hsl(249, 32%, 17%);
+}
+
+/*------------------------------------------------------------------*/
+/*Shopping Cart styling*/
+/*-----------------------------------------------------------------*/
+.cart {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 360px;
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--third-color);
+  box-shadow: 2px 0 4px;
+  transition: 0.3s;
+  opacity: 1;
+  color: var(--first-color);
+}
+
+.cart.active {
+  right: 0;
+}
+
+/*-----------------Cart title-----------------------*/
+.cartTitle {
+  font-weight: 500;
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.cartBox {
+  display: grid;
+  grid-template-columns: 32% 50% 18%;
+  align-items: center;
+  gap: 1rem;
+}
+
+/*-----------------Cart image-----------------------*/
+
+.cartImg {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.detailBox {
+  display: grid;
+  row-gap: 0.5rem;
+}
+
+/*-----------------Cart product title-----------------------*/
+
+.cartProductTitle {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+/*-----------------Cart price-----------------------*/
+
+.cartPrice {
+  font-weight: 400;
+}
+
+/*-----------------Cart quantity-----------------------*/
+
+.cartQuantity {
+  border: 1px solid var(--text-color);
+  border-radius: 1px;
+  outline-color: var(--forth-color);
+  width: 3rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+/*-----------------Cart remove-----------------------*/
+
+.cartRemove {
+  font-size: 20px;
+  color: var(--first-color);
+  cursor: pointer;
+}
+
+/*-----------------Cart total-----------------------*/
+
+.total {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  border-top: 1px solid var(--text-color);
+}
+
+.totalTitle {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.totalPrice {
+  margin-left: 0.5rem;
+}
+
+/*-----------------Cart buy now button-----------------------*/
+
+.btnBuy {
+  display: flex;
+  margin: 1rem auto 0 auto;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  background: var(--second-color);
+  border: var(--forth-color);
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btnBuy:hover {
+  background: var(--forth-color);
+  color: white;
+}
+
+/*-----------------Cart close-----------------------*/
+
+#closeCart {
+  position: absolute;
+  font-size: 2rem;
+  top: 4rem;
+  right: 1rem;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+
+*****************************************************
+LISAS CODE
+
+
+*********************************************************
+LAYER TEXT AND IMAGE IN HEADER
+*****************************************************
+
+header{
+  position:relative;
+}
+
+.header-image {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+/*------------------------------------------------------------------------------*/  
+
+.name h1 {
+  font-size: 60px;
+  font-weight: 600;
+  background-image: linear-gradient(to right, blue, red);
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  text-align: center;
+}
+
+/*------------------------------------------------------------------------------*/  
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+  background: #e7eaf6;
+  position: sticky;
+  z-index: 999;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+  top: 0;
+  background-image: url("..\images\collectibles\banner_edizkan.png");
+  
+}
+
+.nameShift{
+  position: absolute;
+  top: 15%;
+  left:5%;
+font-size: larger;
+ background: linear-gradient(to right, blue, red);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;  
+}
+#nameShifter{
+  position: absolute;
+  top: 10%;
+  left:5%;
+}
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#navbar li {
+  list-style: none;
+  padding: 0 20px;
+  position: relative;
+}
+
+#navbar li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #113f67;
+  transition: 0.3s ease;
+}
+
+#navbar li a:hover {
+  color: blue;
+}
+
+
+#navbar li a i {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+#mobile {
+  display: none;
+  align-items: center;
+}
+
+#close {
+  display: none;
+}
+/*-------------------------------------------------------*/
+
+
+**************************************************
+BODY STYLING
+**************************************************
+
+/* container style rolled up to avoid repeat code */
+.HQ_container,
+.BC_container,
+.Supes_container {
+  padding:10px;
+  margin:5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 2px auto;
+  padding: 20px;
+  box-sizing: border-box;
+ 
+  
+}
+
+/* container video style rolled up to avoid repeat code */
+.HQ_container img,
+.BC_container img,
+.Supes_container img{
+  padding:10px;
+  margin: 2px auto;
+  max-width: 50%;
+  height: auto;
+  border: 5px solid #113f67;
+  border-radius: 5px;
+}
+/* container content style rolled up to avoid repeat code */
+div.HQ_content,
+div.BC_content,
+div.Supes_content {
+  padding:10px;
+  margin:5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width:  100%;
+  box-sizing: border-box;
+  border-radius: 5px;
+  scroll-margin-inline: 8px;
+  border: 5px solid #113f67;
+  border-color: #113f67;
+  background-color: #a2a8d3;
+}
+
+/* rollup style to avoid dupe code */
+.HQ_container .HQ_text h6,
+.BC_container .BC_text h6,
+.Supes_container .Supes_text h6,
+.HQ_container .HQ_text h5,
+.BC_container .BC_text h5,
+.Supes_container .Supes_text h5 {
+  margin-top: 5px;
+  box-sizing: border-box;
+ 
+}
+
+/* text part of container css styles rewritten to rollup the div style */
+.HQ_container .HQ_text,
+.BC_container .BC_text,
+.Supes_container .Supes_text{
+  width: calc((50% -2px));
+  padding: 0 20px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  color: #113f67;
+  text-align: left;
+  }
+
+
+#wrapper, img{
+    width:100%;
+    height:50%;
+}
+
+/* image css styles rewritten to rollup the div style */
+#common img,
+#uncommon img,
+#epic img,
+#rare img,
+#legendary img{
+    max-width: 50%;
+    }
+
+/* image css styles rewritten to rollup the div style */
+#cowl1 img,
+#cowl2 img,
+#cowl3 img,
+#cowl4 img,
+#cowl5 img,
+#common_superman img,
+#uncommon_superman img,
+#rare_superman img,
+#epic_superman img,
+#legendary_superman img {
+  max-width: 50%;
+  }
+body{
+  color: #38598b;
+  background-color: #e7eaf6;
+  font-family: montserrat;
+}
+#body{
+    font-family: montserrat;
+    color: rgb(6,117,232);
+    overflow: hidden;
+}
+
+#HarleyQuinn,
+#Superman,
+#Batcowls{
+  padding:10px;
+  margin:5px;
+  background-color: #113f67;
+  color:#e7eaf6;
+   border-radius: 5px;
+  border: 5px solid #a2a8d3;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Style the buttons that are used to open and close the accordion panel */
+
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
+/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+
+.aboutMeImage{
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .top-row {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .bottom-row {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  h2, p {
+    margin: 0;
+  }
+  
+  
+  
+/* BELOW TABLE IS FROM YOU TUBE AND ADJUSTED TO MATCH OUR STYLE 
+// PLUS FUNCTIONALITY ADDED TO MAKE IT INTERACTIVE AND RESPONSIVE USING JS
+  // https://www.youtube.com/watch?v=oUkVhRj4EuU
+  */
+
+  .table_header{
+    display:flex;
+    
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    color: #113f67;
+    background-color:#a2a8d3;
+    font-family: montserrat;
+  }
+
+  button{
+  padding:12px 16px;
+  margin:5px;
+  background-color: #113f67;
+  color:#e7eaf6;
+  border-radius: 5px;
+  border: 2px solid #a2a8d3;
+  cursor: pointer;
+  font-size: 16px;
+  
+  font-family: montserrat;
+  }
+
+  td button:nth-child(1){
+    background-color: #38598b;
+    padding:0 10px;
+    color:#e7eaf6;
+    display: inline-block;
+  }
+
+  /* this was to be a 2nd button but I couldnt implement it on time*/
+  td button:nth-child(2){
+    background-color: #f8000f;
+    padding:0 10px;
+    color:#e7eaf6;
+    display: inline-block;
+  }
+
+  .glHide{
+    background-color: transparent;
+    border: none;
+        
+  }
+  .editbutton{
+    display: inline-block;
+  }
+  .deletebutton{
+    display: inline-block;
+  }
+  .table_header p{
+    color: #02098f;
+    font-family: montserrat;
+  }
+
+  .add_new{
+    background-color: #38598b;
+    padding:0 10px;
+    border: 2px solid #e7eaf6;
+    border-radius: 5px;
+    
+    
+  }
+
+  input{
+    padding: 0px 10px 0px 0px;
+    margin:5px;
+    margin-bottom: 5px;
+    outline: none;
+    border: 2px ridge #113f67;
+    border-radius: 5px;
+    color: #113f67;
+    text-align: center;
+    font-family: montserrat;
+ 
+    
+   
+  }
+
+  .table_section{
+    height:500px;
+    overflow: auto;
+  }
+
+  table{
+    width: 100%;
+    table-layout:fixed;
+    min-width:900px;
+    border-collapse: collapse;
+    font-family: monserrat;
+    color:#38598b;
+    font-family: montserrat;
+  }
+
+  thead th{
+    position:sticky;
+    top:0;
+    background-color: #e7eaf6;
+    color: #113f67;
+    font-size: 15px;
+   
+  }
+
+    th, td{
+        border-bottom: 2px solid #a2a8d3;
+        padding: 10px 10px;
+        word-break:normal;
+        text-align:center;
+             }
+
+  td img, video{
+    height: 50px;
+    width: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 2px solid #a2a8d3;
+  }
+ 
+  tr:hover td {
+    color: #a2a8d3;
+    cursor: pointer;
+    background-color: #e7eaf6;
+  }
+  .pagination{
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 10px 20px;
+   
+  }
+
+  .pagination div{
+    padding:10px;
+    border: 2px solid #a2a8d3;
+    height: 40px;
+    width: 40px;
+    border-radius:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #113f67;
+    color: #e7eaf6;
+    box-shadow: 0px 0px 4px 0px rgba(0,0,0,0.75);
+    margin: 0 5px;
+    cursor: pointer;
+  }
+  
+  ::placeholder {
+    color:#0298cf;
+  }
+  .my-table td{
+    width:50%;
+  }
+  #my-table::-webkit-scrollbar {
+    height: 5px;
+    width: 5px;
+  }
+
+  #my-table::-webkit-scrollbar-track {
+   box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+  }
+
+  #my-table::-webkit-scrollbar-thumb {
+    box-shadow:inset 0 0 6px rgba(0,0,0,0.3);
+  }
+
+  /* ********************************** */
+  /* style for testimonials/myform/sitenav footer popup */
+  /* ********************************** */
+  
+  #siteNAV,
+  #testimonials {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    background-color:#a2a8d3;
+    border: 5px #02098f;
+    padding: 10px;
+    overflow-y: scroll;
+    overflow-x: scroll;
+    max-height: 400px;
+       
+  }
+   /* ********************************** */
+  /* style for footer sign up popup */
+  /* ********************************** */
+  #form_container {
+    position: relative;
+    text-align: center;
+  }
+  
+  #form_container img {
+    display: block;
+    margin: 0 auto;
+    opacity: 0.5; 
+    height: auto;
+  }
+
+  
+  #form_container .form_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    width: 100%;
+    
+    padding: 20px;
+  }
+
+  #mytextbox{
+    padding: 0px 10px 0px 0px;
+    margin:5px;
+    margin-bottom: 5px;
+    outline: none;
+    border: 2px ridge #113f67;
+    border-radius: 5px;
+    color: #113f67;
+    text-align: center;
+  }
+  
+  /* star icon style for parent id star and child class star-rating in testimonials*/
+  .star-rating,
+  #star{
+       color:orange;
+     }
+  
+  /* Style the scroll bar */
+  #myForm::-webkit-scrollbar{
+    width: 10px;
+  }
+  #testimonials::-webkit-scrollbar {
+    width: 10px;
+  }
+  #myForm::-webkit-scrollbar-track{
+    background-color: #f1f1f1;
+  }
+  #testimonials::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+  }
+  #myForm::-webkit-scrollbar-thumb{
+    background-color: #888;
+    border-radius: 5px;
+  }
+  #testimonials::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 5px;
+  }
+   /* ********************************** */
+  /* style for signup from footer */
+  /* ********************************** */
+ 
+.form img{
+  width:100%;
+}
+  
+  /* The popup form - hidden by default */
+  .form-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    background-color:#a2a8d3;
+    border: 5px #02098f;
+    padding: 10px;
+    overflow-y: scroll;
+    overflow-x: scroll;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+  
+  }
+  
+  /* Add styles to the form container */
+  .form-container {
+    max-width: 800px;
+    padding: 10px;
+  
+  }
+  
+  /* width input fields */
+  .form-container input[type=text], .form-container input[type=password] {
+    width: 70%;
+    padding: 10px;
+    margin: 10px 0 10px 0;
+    border: none;
+    background: #e7eaf6;
+  }
+  
+  /* When the inputs get focus, do something */
+  .form-container input[type=text]:focus, .form-container input[type=password]:focus {
+    background-color: #113f67;
+    outline: none;
+    padding:10px;
+  }
+  
+  /* Set a style for the submit/login button */
+  .form-container .btn {
+    background-color:#38598b;
+    color: #a2a8d3;
+    padding: 10px 10px;
+    border: 10px #02098f;
+    border-radius: 5px;
+    border-color: #a2a8d3;
+    cursor: pointer;
+    width: 50%;
+    margin-bottom:10px;
+    opacity: 0.8;
+  }
+  
+  /* Add a dark background color to the cancel button */
+  .form-container .cancel {
+    background-color: #113f67;
+    border-color: #0298cf;
+    border-radius: 5px;
+  }
+  
+  /* Add some hover effects to buttons */
+  .form-container .btn:hover, .open-button:hover {
+    opacity: 1;
+  }
+    
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight:bolder;
+  }
+  
+
+  /* **************************************** */
+  /*  GLOWING SPONSORED AD */
+
+  .glow {
+    animation: blinker 1s linear infinite;
+  }
+  
+  @keyframes blinker {
+    50% {
+      opacity: 0;
+    }
+  }
+
+
+  /*------------------------------------------------------------------------*/
+/*Media queries - Responsive  web design styling*/
+/*-----------------------------------------------------------------*/
+@media (max-width: 1080px) {
+  .nav {
+    padding: 15px;
+  }
+
+  section {
+    padding: 3rem 0 2rem;
+  }
+
+  .container {
+    margin: 0 auto;
+    width: 90%;
+  }
+
+  .shop {
+    margin-top: 2rem !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav {
+    padding: 11px;
+  }
+
+
+  .cart {
+    width: 320px;
+  }
+}
+
+@media (max-width: 360px) {
+  .shop {
+    margin-top: 1rem !important;
+  }
+
+  .cart {
+    width: 280px;
+  }
+}
+
+/*-------------------------------------------------------------------------*/
+
+.container {
+  overflow: hidden;
+}
+
+.filterDiv {
+  width: 220px;
+  padding-left: 0;
+  display: none;
+  /*Hidden by default */
+}
+
+/* The "show" class is added to the filtered elements */
+.show {
+  display: block;
+}
+
+/* Style the buttons */
+.btn {
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  background-color: var(--second-color);
+  cursor: pointer;
+  margin-bottom: 2rem;
+  border-radius: 4px;
+  user-select: none;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--forth-color);
+}
+
+/* Add a light grey background on mouse-over */
+.btn:hover {
+  background-color: var(--third-color);
+  color: white;
+}
+
+/* Add a dark background to the active button */
+.btn.active {
+  background-color: var(--third-color);
+  color: white;
+}
+
+/*-------------------------------------------------------*/
+
+/*Media query*/
+
+@media (max-width: 799px) {
+  #navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: fixed;
+    top: 0px;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background: #e7eaf6;
+    box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    padding: 80px 0 0 10px;
+  }
+
+  #navbar li {
+    margin-bottom: 25px;
+  }
+
+
+  #mobile {
+    display: flex;
+  }
+
+  #mobile i {
+    color: #113f67;
+    font-size: 24px;
+    padding-left: 20px;
+  }
+
+  #bar {
+    display: initial;
+  }
+
+  #close {
+    display: initial;
+    font-size: 24px;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: #113f67;
+  }
+
+  #lg-bag
+   {
+    display: none;
+  }
+}
+
+@media (max-width: 477px) {
+  .section-p1 {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  #header{
+    padding: 10px 30px;
+  }
+
+  #hero {
+    padding: 0 20px;
+    height: 70vh;
+    background-position: 55%;
+  }
+
+  #newsletter {
+    padding: 40px 20px;
+  }
+
+  #newsletter .form {
+    width: 100%;
+  }
+
+  footer .copyright {
+    text-align: start;
+  }
+}
+/*Media query*/
+
+
+@media (max-width:799px) {
+  #navbar {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      position: fixed;
+      top: 0px;
+      right: -300px;
+      width: 300px;
+      height: 100vh;
+      background: #e7eaf6;
+      box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      padding: 80px 0 0 10px;
+  }
+  #navbar li {
+      margin-bottom: 25px;
+  }
+  #mobile {
+      display: flex;
+  }
+  #mobile i {
+      color: #113f67;
+      font-size: 24px;
+      padding-left: 20px;
+  }
+  #bar {
+      display: initial;
+  }
+  #close {
+      display: initial;
+      font-size: 24px;
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      color: #113f67;
+  }
+  #lg-bag,
+  #lg-search {
+      display: none;
+  }
+}
+
+
+@media (max-width:477px) {
+  .section-p1 {
+      padding: 20px;
+  }
+  h1 {
+      font-size: 38px;
+  }
+  h2 {
+      font-size: 32px;
+  }
+  #header {
+      padding: 10px 30px;
+  }
+  #hero {
+      padding: 0 20px;
+      height: 70vh;
+      background-position: 55%;
+  }
+#newsletter {
+      padding: 40px 20px;
+  }
+  #newsletter .form {
+      width: 100%;
+  }
+  footer .copyright {
+      text-align: start;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+  .image-card {
+    flex-basis: calc(50% - 20px);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .image-card {
+    flex-basis: 100%;
+    margin-right: 0;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.table{
+  width: 100%;
+}
+

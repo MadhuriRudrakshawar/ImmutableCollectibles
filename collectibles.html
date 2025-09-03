@@ -1,0 +1,675 @@
+<!-- collectibles.html - Immutable Collectibles Website - Page 2
+    By Lisa Everard (Student ID - 22198598 ) - HDBC_JANBL
+
+    Continuous Assessment 2 - Web Design and Client Side Scripting 
+    /*======== Immutable Collectible Website =========*/
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>DC NFT COLLECTIONS</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!--Icon Link-->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Link to external CSS sheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<!--NAVIGATION BAR-->
+
+<body onload="hideDIVs();">
+  <div id="header">
+    <ul id="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shopping.html">Shop</a></li>
+      <li><a href="collectibles.html">Collectibles</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li id="lg-bag">
+        <a href="#"><i class="bx bxs-shopping-bags" id="bagIcon"></i></a>
+      </li>
+      <li>
+        <a href="#" id="close"><i class="bx bx-x"></i></a>
+      </li>
+    </ul>
+  </div>
+  <div id="mobile">
+    <a href="#"><i class="bx bxs-shopping-bags"></i></a>
+    <i class="bx bx-menu" id="bar"></i>
+  </div>
+
+  <!--Name of the website-->
+  <header>
+    <div class="header-image">
+      <img src="images/background/back1.png" alt="header banner" id="formImg">
+    </div>
+    <div class="nameShift">
+      <h2>IMMUTABLE COLLECTIBLES</h2>
+    </div>
+  </header>
+
+  <!-- CONTAINER TO CONTROL STYLE OF WIREFRAME SPLIT 4/8 FOR USER EXPERIENCE -->
+
+  <div class="container" style="margin-top: 30px">
+    <div class="row">
+      <div class="col-sm-4">
+        <!-- INFO AND INTRO TO BATCOWLS -->
+
+        <h2>DC Batcowl Collection</h2>
+        <h5>PARTNERED WITH PALM NFT STUDIO</h5>
+        <div>
+          <img src="images/collectibles/DC_Batcowl.jpg" alt="DC Batcowl x Palm NFT collection" class="aboutMeImage">
+        </div>
+
+        <p>
+          Holders of NFTs from the Bat Cowl Collection will gain access to an
+          unprecedented two-year journey with new features and upgrades being
+          announced every 52 days, pushing what’s possible with web3
+          experiences and engaging fans more than ever, with their favorite
+          Caped Crusader.
+        </p>
+        <br>
+        <!-- INFO AND INTRO TO BATCOWL UTILITY - COMIC VOTING AND DESIGN -->
+
+        <h2>Batman: The Legacy Cowl</h2>
+        <h5>CREATE A NEW COMIC BOOK SERIES</h5>
+        <div>
+          <img src="images/collectibles/legacyCowl.jpg" alt="DC Batcowl x Palm NFT
+            collection" class="aboutMeImage" onmouseover="myComic(this)" onmouseout="myComic(this)">
+        </div>
+
+        <p>
+          Bat Cowls offer the ability to vote on an original comic book
+          series, Batman: The Legacy Cowl defining storylines, characters and
+          art with legendary DC creators Dan Abnett, Pablo Collar and Mikel
+          Janin.
+        </p>
+        <br>
+
+        <!-- SPONSORED AD WITH SPECIAL EFFECT TO SHOWCASE SOME MERCH -->
+
+        <a href="shopping.html">
+          <h2>Visit our NFT Merch Shop</h2>
+        </a>
+        <h5 class="glow">DIGITAL TO PHYSICAL TRENDING</h5>
+        <div>
+          <img src="images/product/product9.png" alt="Shop merch" class="aboutMeImage" onmouseover="myMerch(this)"
+            onmouseout="myMerch(this)">
+        </div>
+
+        <p>
+          We welcome you to check out our Phygital merchandise store, pick
+          from our extensive shop or upload your own NFT for a personalised
+          purchase
+        </p>
+
+        <!-- SOME HYPERLINKS LISTED -->
+
+        <hr class="d-sm-none">
+      </div>
+
+      <!-- START OF MAIN BODY OF COLLECTIBLES PAGE 8/12 ON WIREFRAME -->
+
+      <div class="col-sm-8">
+        <!-- INFO ABOUT BATCOWL COLLECTION AND 5 OF OVER 10,000 BATCOWLS AVAILABLE HIGHLIGHTED IN INFO CARD DROP DOWN LIST - DOM -->
+
+        <a id="Batcowls_NAV">
+          <h2>DC Batcowls</h2>
+        </a>
+
+        <h5>
+          EXPRESS YOURSELF WITH YOUR COLLECTIBLES, AND PARTICIPATE IN ORIGINAL
+          STORYLINES.
+        </h5>
+        <p>
+          This is your invitation to join the Bat Faction. Our world is
+          descending into chaos and disorder. It is more important than ever
+          that we join together to save it. Stand with me. Stand for justice.
+          Stand for those who cannot protect themselves. I do not wear my mask
+          to hide who I am. I wear it to create what I am.
+        </p>
+
+        <select id="Batcowls" onChange="alertOption();">
+          <option value="">Please select one of the below options</option>
+          <option value="cowl1">Low profile jaw - Batcowl - Resin</option>
+          <option value="cowl2">Nightwing Batcowl</option>
+          <option value="cowl3">Cowl with Head Mod green and blue</option>
+          <option value="cowl4">Wood Cowl</option>
+          <option value="cowl5">Batsense infrared receptor</option>
+        </select>
+
+        <div id="cowl1" class="BC_container">
+          <div class="BC_content">
+            <img src="images/collectibles/Cowl1.jpg" alt="Brute blue batcowl">
+            <div class="BC_text">
+              <h5>I'm not afraid of the shadows because I am the shadows</h5>
+              <br>
+              <h6>Edition size: 1 of 1</h6>
+              <h6>Material: Brute blue resin</h6>
+            </div>
+          </div>
+        </div>
+        <div id="cowl2" class="BC_container">
+          <div class="BC_content">
+            <img src="images/collectibles/Cowl2.jpg" alt="image of a cupcake">
+            <div class="BC_text">
+              <h5>Nightwing batcowl</h5>
+              <br>
+              <h6>Edition size: 1 of 1</h6>
+              <h6>Material: Vinyl Black and Blue domino</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="cowl3" class="BC_container">
+          <div class="BC_content">
+            <img src="images/collectibles/Cowl3.jpg" alt="image of a Harleys hyena">
+            <div class="BC_text">
+              <h5>Pulse emitter batcowl</h5>
+              <br>
+              <h6>Edition size: 1 of 1</h6>
+              <h6>Material: Vinyl Green and Blue domino</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="cowl4" class="BC_container">
+          <div class="BC_content">
+            <img src="images/collectibles/Cowl4.jpg" alt="image of a Harleys goon">
+            <div class="BC_text">
+              <h5>Solomon Grundy - wood cowl</h5>
+              <br>
+              <h6>Edition size: 1 of 1</h6>
+              <h6>Material: Light Wood Cowl</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="cowl5" class="BC_container">
+          <div class="BC_content">
+            <img src="images/collectibles/Cowl5.jpg" alt="image of HQ birds of prey">
+            <div class="BC_text">
+              <h5>Batsense infrared receptor</h5>
+              <br>
+              <h6>Edition size: 1 of 1</h6>
+              <h6>Material: Vinyl Black and Blue domino</h6>
+            </div>
+          </div>
+        </div>
+        <br>
+        <br>
+        <!--INFO ABOUT 5 HARLEY QUINN NFTS ON THE NFT.DCUNIVERSE.COM WEBSITE -->
+
+        <a id="Harley_Quinn_NAV">
+          <h2>Harley Quinn Freakin' Boxes of Awesome</h2>
+        </a>
+        <h5>
+          HARLEY QUINN CORDIALLY INVITES YOU TO HER ANNIVERSARY, HER WAY
+        </h5>
+        <p>
+          The Clown Princess of Crime, Harley Quinn, kicked off a celebration
+          (TOTALLY NOT A CRIME SPREE) to celebrate 30 years of schemes in
+          Gotham City. Featuring Common, Uncommon, Rare, Epic and Legendary
+          rarities, each Freakin’ Awesome Box of Mayhem is an access pass to
+          the Harley Quinn Crew and will never be minted again.
+        </p>
+
+        <select id="HarleyQuinn" onChange="alertChoice();">
+          <option value="">Please select one of the below options</option>
+          <option value="common">I like exploding cupcakes</option>
+          <option value="uncommon">I like Harleys bat</option>
+          <option value="rare">I like Harleys hyena</option>
+          <option value="epic">I want to join Harleys goons</option>
+          <option value="legendary">
+            I like Harley Quinn: Birds of Prey
+          </option>
+        </select>
+
+        <div id="common" class="HQ_container">
+          <div class="HQ_content">
+            <img src="images/collectibles/TrickedOutTreat.jpg" alt="Common cupcake">
+
+            <div class="HQ_text">
+              <h5>
+                Celebrating 30 years of Harley Quinn lore, party with this
+                Common Cupcake
+              </h5>
+              <br>
+              <h6>Rarity: Common</h6>
+              <h6>Rarity weight: 45%</h6>
+              <h6>Edition size: 12,000</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="uncommon" class="HQ_container">
+          <div class="HQ_content">
+            <img src="images/collectibles/WannaPlay.jpg" alt="Harleys hammer">
+
+            <div class="HQ_text">
+              <h5>
+                Some pink. Some perfect spark of a catalytic whatchamacallit
+                that's going to send this thing from eleven to thirteen point
+                two. Namely, me.
+              </h5>
+              <br>
+              <h6>Rarity: Common</h6>
+              <h6>Rarity weight: 45%</h6>
+              <h6>Edition size: 9,000</h6>
+            </div>
+          </div>
+        </div>
+        <div id="rare" class="HQ_container">
+          <div class="HQ_content">
+            <img src="images/collectibles/MyNewLove.jpg" alt="Harleys hyenas">
+
+            <div class="HQ_text">
+              <h5>
+                My crew is all about being yourself - find your strengths and
+                express yourself ...be it in the form of art, explosives,
+                artistic explosives, or whatever!
+              </h5>
+              <br>
+              <h6>Rarity: Rare</h6>
+              <h6>Rarity weight: 45%</h6>
+              <h6>Edition size: 4,500</h6>
+            </div>
+          </div>
+        </div>
+        <div id="epic" class="HQ_container">
+          <div class="HQ_content">
+            <img src="images/collectibles/TheOneNOnly.jpg" alt="Harleys modern look">
+            <div class="HQ_text">
+              <h5>
+                Harley Quinn requests the pleasure of your company at a
+                SUPER-SECRET, TOTALLY NOT A CRIME SPREE, CELEBRATION
+              </h5>
+              <br>
+              <h6>Rarity: Epic</h6>
+              <h6>Rarity weight: 10%</h6>
+              <h6>Edition size: 3,000</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="legendary" class="HQ_container">
+          <div class="HQ_content">
+            <img src="images/collectibles/YoursTruly.jpg" alt="Harleys classic look">
+            <div class="HQ_text">
+              <h5>
+                Stop by any time, meet the other goons, henches and others,
+                and be a part of my schemes in Gotham City. XOXO, Harley Quinn
+              </h5>
+              <br>
+              <h6>Rarity: Legendary</h6>
+              <h6>Rarity weight: 5%</h6>
+              <h6>Edition size: 1,500</h6>
+            </div>
+          </div>
+        </div>
+        <br>
+        <br>
+        <!-- INFO ABOUT 5 RARITES OF SUPERMAN NO 1 COMIC NFTS -->
+
+        <a id="Superman_NAV">
+          <h2>Collect DC Comics from the archives digitally</h2>
+        </a>
+        <h5>
+          FEATURING THE ORIGIN OF THE MAN OF STEEL, CLARK KENT'S FIRST DAY AT
+          THE DAILY STAR NEWSPAPER, AND SUPERMAN.
+        </h5>
+        <p>
+          DC Comics is expanding its NFT offerings with the launch of its
+          collectible comics on the Palm network, the Ethereum-based
+          blockchain focused on energy efficiency. These NFT comics will be
+          dropped as weekly launches which can be bought, sold, and traded via
+          the fan NFT marketplace at nft.dcuniverse.com
+        </p>
+
+        <select id="Superman" onChange="alertSelect();">
+          <option value="">Please select one of the below options</option>
+          <option value="common_superman">
+            Common Superman variant cover
+          </option>
+          <option value="uncommon_superman">
+            Uncommon Superman variant cover
+          </option>
+          <option value="rare_superman">Rare Superman variant cover</option>
+          <option value="epic_superman">Epic Superman variant cover</option>
+          <option value="legendary_superman">
+            Legendary Superman variant cover
+          </option>
+        </select>
+
+        <div id="common_superman" class="Supes_container">
+          <div class="Supes_content">
+            <img src="images/collectibles/superman_common.jpg" alt="Common Superman Comic">
+
+            <div class="Supes_text">
+              <h5>
+                The first DC Collectible Comic to be sold on the blockchain
+                was Superman #1 on Oct 27th 2023 in 5 rarities.
+              </h5>
+              <br>
+              <h6>Total supply: 3,000</h6>
+              <h6>Rarity: Common</h6>
+              <h6>Rarity supply: 1,200</h6>
+              <h6>Rarity weight: 40%</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="uncommon_superman" class="Supes_container">
+          <div class="Supes_content">
+            <img src="images/collectibles/superman_uncommon.jpg" alt="Uncommon Superman Comic">
+
+            <div class="Supes_text">
+              <h5>
+                The first DC Collectible Comic to be sold on the blockchain
+                was Superman #1 on Oct 27th 2023 in 5 rarities.
+              </h5>
+              <br>
+              <h6>Total supply: 3,000</h6>
+              <h6>Rarity: Uncommon</h6>
+              <h6>Rarity supply: 900</h6>
+              <h6>Rarity weight: 30%</h6>
+            </div>
+          </div>
+        </div>
+        <div id="rare_superman" class="Supes_container">
+          <div class="Supes_content">
+            <img src="images/collectibles/superman_rare.jpg" alt="Superman Rare Comic">
+
+            <div class="Supes_text">
+              <h5>
+                The first DC Collectible Comic to be sold on the blockchain
+                was Superman #1 on Oct 27th 2023 in 5 rarities.
+              </h5>
+              <br>
+              <h6>Total supply: 3,000</h6>
+              <h6>Rarity: Rare</h6>
+              <h6>Rarity supply: 450</h6>
+              <h6>Rarity weight: 15%</h6>
+            </div>
+          </div>
+        </div>
+        <div id="epic_superman" class="Supes_container">
+          <div class="Supes_content">
+            <img src="images/collectibles/superman_epic.jpg" alt="Superman Epic Comic">
+            <div class="Supes_text">
+              <h5>
+                The first DC Collectible Comic to be sold on the blockchain
+                was Superman #1 on Oct 27th 2023 in 5 rarities.
+              </h5>
+              <br>
+              <h6>Total supply: 3,000</h6>
+              <h6>Rarity: Epic</h6>
+              <h6>Rarity supply: 300</h6>
+              <h6>Rarity weight: 10%</h6>
+            </div>
+          </div>
+        </div>
+
+        <div id="legendary_superman" class="Supes_container">
+          <div class="Supes_content">
+            <img src="images/collectibles/superman_legendary.jpg" alt="Harleys classic look">
+            <div class="Supes_text">
+              <h5>
+                The first DC Collectible Comic to be sold on the blockchain
+                was Superman #1 on Oct 27th 2023 in 5 rarities.
+              </h5>
+              <br>
+              <h6>Total supply: 3,000</h6>
+              <h6>Rarity: Legendary</h6>
+              <h6>Rarity supply: 150</h6>
+              <h6>Rarity weight: 5%</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jumbotron text-center" style="margin-bottom: 0">
+
+    <!--_____________________________________________________________________-->
+
+    <!--Newsletter Section-->
+    <section id="newsletter">
+      <!--Newsletter Text-->
+      <div class="newstext">
+        <h4>Sign Up For Newsletters</h4>
+        <p>
+          Get E-mail updates about our latest shop and
+          <span>special offers</span>
+        </p>
+      </div>
+      <!--Newsletter Form-->
+      <div class="form" id="formMail">
+        <button class="signUpBtn">Sign Up Now</button>
+      </div>
+    </section>
+    <!--_____________________________________________________________________-->
+    <!--Footer Section-->
+    <footer>
+      <!--Contact Column-->
+      <div class="col">
+        <h4>Contact</h4>
+        <p><strong>Address:</strong> 15,StationRoad,Dublin</p>
+        <p><strong>Phone:</strong> +353 896745231</p>
+        <p><strong>E-mail:</strong></p>
+        <p>immutable_collectibles@gmail.com</p>
+      </div>
+      <!--About Column-->
+      <div class="col">
+        <h4>Useful Links</h4>
+        <a href="#" onclick="openForm()">Sign up</a>
+        <a href="#" onclick="toggleTestimonials()">Testimonials</a>
+        <a href="#" onclick="openNAV()">SiteNav</a>
+      </div>
+      <!--My Account Column-->
+      <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sign In</a>
+        <a href="shopping.html">View Cart</a>
+        <a href="shopping.html">My wishlist</a>
+        <a href="#">Help</a>
+      </div>
+      <!--Install Column-->
+      <div class="col install">
+        <div class="follow">
+          <!--Follow us icons-->
+          <h4>Follow Us</h4>
+          <div class="iconFooter">
+            <i class='bx bxl-facebook-square'></i>
+            <i class='bx bxl-twitter'></i>
+            <i class='bx bxl-instagram'></i>
+            <i class='bx bxl-pinterest'></i>
+            <i class='bx bxl-youtube'></i>
+          </div>
+       
+
+      <div class="copyright">
+        <p><strong>©2023 Immutable Collectibles</strong></p>
+      </div>
+    </footer>
+
+    <!-- ******************************* -->
+    <!-- A button to open and close the testimonials -->
+    <!-- ******************************* -->
+
+    <a href="#" onclick="openForm()">Signup</a>
+    <!-- The form -->
+
+    <div class="form-popup" id="myForm">
+      <form action="mailto:x22198598@student.ncirl.ie" method="get" enctype="text/plain" class="form-container">
+        <div id="form_container">
+          <div class="form_image">
+            <img src="images/background/orderform_bg.png" alt="Art by Edizkan">
+          </div>
+
+          <div class="form_text myform_font">
+            <h2>Sign up form</h2>
+
+            <select name="youpick" id="pick" class="pick" onchange="alertMessage(this);">
+              <option value="option1" id="option1" selected>
+                Sign up for product alerts
+              </option>
+              <option value="option2" id="option2">
+                Sign up for price tracker
+              </option>
+              <option value="both" id="both">Both</option>
+            </select>
+            <br>
+            <span><label for="email"><b>Email:</b></label>
+              <input type="text" placeholder="Enter Email" class="mytextbox" name="email" id="email" required></span>
+            <br>
+            <span><label for="fname"><b>First Name:</b></label>
+              <input type="text" placeholder="Enter First Name" class="mytextbox" id="fname" name="fname"
+                required ></span>
+            <br>
+            <span><label for="lname"><b>Last Name:</b></label>
+              <input type="text" placeholder="Enter Last Name" id="lname" class="mytextbox" name="lname"
+                required ></span>
+            <br>
+
+            <button type="submit" class="btn sub">Submit</button>
+            <button type="button" class="btn cancel" onclick="closeForm()">
+              Close
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!--create and event listener to launch the testimonials when the link is clicked, the default setting is off -->
+
+
+    <div id="testimonials" style="display: none">
+      <h2>Testimonials</h2>
+
+      <!--also add a 2nd function to the event listener, when close is selected the default setting is returned -->
+
+      <button onclick="toggleTestimonials()">Close</button>
+      <h6>Lisa, Meath</h6>
+      <div id="star">
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+      </div>
+      <p>
+        "I used to spend hundreds of dollars on physical collectibles, but
+        ever since I started using this app, I've been able to satisfy my
+        collecting addiction without breaking the bank. The variety of digital
+        collectibles available is amazing!"
+      </p>
+      <br>
+      <h6>Madhuri, Dublin</h6>
+      <div class="star-rating">
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+      </div>
+      <p>
+        "I never thought I'd be interested in collecting digital items, but
+        this app changed my mind. It's so convenient to have my entire
+        collection in one place, and I love the social aspect of being able to
+        connect with other collectors."
+      </p>
+      <br>
+      <h6>Nomana, Dublin</h6>
+      <div class="star-rating">
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+      </div>
+      <p>
+        "As someone who travels frequently, it's been tough to keep up with my
+        physical collectibles. This app has been a lifesaver! I can continue
+        building my collection even when I'm on the go."
+      </p>
+      <br>
+      <h6>Hamilton, Dublin</h6>
+      <div class="star-rating">
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+      </div>
+      <p>
+        "I've always been hesitant to purchase physical collectibles because
+        of the fear of damage or loss. With this app, I don't have to worry
+        about that anymore. My digital collection is safe and sound, and I can
+        access it from anywhere."
+      </p>
+      <br>
+      <h6>Alan, Dublin</h6>
+      <div class="star-rating">
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+        <span class="fa-solid fa-star"></span>
+      </div>
+      <p>
+        "I've been using this app for a few months now, and I'm blown away by
+        the quality of the collectibles. The attention to detail is
+        incredible, and I've been able to add some really unique pieces to my
+        collection."
+      </p>
+    </div>
+
+    <!-- ******************************* -->
+    <!-- A hyperlink to open the popup signin/signup form -->
+    <!-- ******************************* -->
+    <!--Prompts the siteNAV popup to open-->
+    <!--LINK MOVED TO OTHER AREA OF FOOTER UNDER USEFUL LINKS-->
+
+    <div id="siteNAV" style="display: none">
+      <h2>Site Navigation</h2>
+      <!--close button within the siteNAV popup-->
+      <button onclick="toggleSiteNAV()">Close</button>
+      <div>
+        <p><a href="index.html">Home Page</a></p>
+        <p><a href="#Harley_Quinn_NAV">Harley Quinn</a></p>
+        <p><a href="#Batcowls_NAV">Batcowls</a></p>
+        <p><a href="#Superman_NAV">Superman Comic</a></p>
+        <p><a href="#Login_NAV">Login Form</a></p>
+        <p><a href="collectibles.html">Collectibles</a></p>
+        <p><a href="shopping.html">Merchansise</a></p>
+        <p><a href="portfolio.html">My Portfolio</a></p>
+      </div>
+    </div>
+  </div>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Link to external JavaScript sheet -->
+  <script  src="js/portfolio_collectibles.js.js"></script>
+  
+</body>
+
+</html>

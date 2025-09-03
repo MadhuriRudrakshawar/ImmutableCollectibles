@@ -1,0 +1,367 @@
+<!-- index.html - Immutable Collectibles Website
+    By Madhuri Rudrakshawar (Student ID - 22231579) - HDSDEV_JAN23
+
+    Continuous Assessment 2 - Web Design and Client Side Scripting 
+    /*======== Immutable Collectible Website =========*/
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Title-->
+  <title>Immutable Collectibles</title>
+  <!--Stylesheet links-->
+  <!--Swiper Framework ( modern free mobile touch slider Library)- -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+  <!--Bootstrap Links-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!--JQuery CDN-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+
+  <!--Jquery validator plug in-->
+  <script src="https://cdn.jsdelivr.net/jquery.validation/1.16.0/jquery.validate.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/jquery.validation/1.16.0/additional-methods.min.js"></script>
+
+  <!--Icon Link-->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <!-- custom css file link  -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!--Name of the website-->
+  <div class="name">
+    <h1>Immutable Collectibles</h1>
+  </div>
+  <!--_____________________________________________________________________-->
+  <!--Navigation Bar-->
+  <div id="header">
+    <ul id="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shopping.html">Shop</a></li>
+      <li><a href="collectibles.html">Collectibles</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li id="lg-bag">
+        <i class="bx bxs-shopping-bags" id="bagIcon"></i>
+      </li>
+    </ul>
+    <!--<i class="bx bx-x shut"></i>-->
+  </div>
+  <div id="mobile">
+    <a href="#"><i class="bx bxs-shopping-bags"></i></a>
+    <i class="bx bx-menu" id="bar"></i>
+  </div>
+  <!--_____________________________________________________________________-->
+  <!--Carousel/slide show using swiper-->
+  <div class="home-bg">
+    <section class="home">
+      <div class="swiper home-slider mySwiper">
+        <div class="swiper-wrapper ">
+          <!--Swiper Image 1-->
+          <div class="swiper-slide slide">
+            <div class="image">
+              <img src="images/product/product9.png" alt="">
+            </div>
+            <!--Swiper Text-->
+            <div class="content">
+              <span>upto 25% off</span>
+              <h3>Phone Covers</h3>
+              <a href="shopping.html" class="btnSwiper">Shop now</a>
+            </div>
+          </div>
+          <!--Swiper Image 2-->
+          <div class="swiper-slide slide">
+            <div class="image">
+              <img src="images/product/product6.png" alt="">
+            </div>
+            <!--Swiper Text-->
+            <div class="content">
+              <span>Get upto 50% off on</span>
+              <h3>Mousepad</h3>
+              <a href="shopping.html" class="btnSwiper" id="slidebtn">Shop now</a>
+            </div>
+          </div>
+          <!--Swiper Image 3-->
+          <div class="swiper-slide slide">
+            <div class="image">
+              <img src="images/product/product2.png" alt="">
+            </div>
+            <!--Swiper Text-->
+            <div class="content">
+              <span>Special Offer</span>
+              <h3>Clock</h3>
+              <a href="shopping.html" class="btnSwiper">shop now</a>
+            </div>
+          </div>
+        </div>
+                <!--Swiper Buttons-->
+
+        <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    
+        <!--Swiper pagination-->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+  </div>
+  <!--_____________________________________________________________________-->
+  <!--Product Category carousel using Swiper-->
+  <section class="category">
+    <!--Carousel Heading-->
+    <h2 class="heading">shop by category</h2>
+    <!--Carousel slider -->
+    <div class="swiper category-slider">
+      <div class="swiper-wrapper">
+        <!--Icon1-->
+        <a href="shopping.html" class="swiper-slide slide">
+          <img src="images/icons/icon1.png" alt="" class="icon">
+          <h3>Clock</h3>
+        </a>
+        <!--Icon2-->
+        <a href="shopping.html" class="swiper-slide slide">
+          <img src="images/icons/icon2.png" alt="" class="icon">
+          <h3>Mousepad</h3>
+        </a>
+        <!--Icon3-->
+        <a href="shopping.html" class="swiper-slide slide">
+          <img src="images/icons/icon3.png" alt="" class="icon">
+          <h3>Notebook</h3>
+        </a>
+        <!--Icon4-->
+        <a href="shopping.html" class="swiper-slide slide">
+          <img src="images/icons/icon4.png" alt="" class="icon">
+          <h3>Phonecover</h3>
+        </a>
+        <!--Icon5-->
+        <a href="shopping.html" class="swiper-slide slide">
+          <img src="images/icons/icon5.png" alt="" class="icon">
+          <h3>Shirts</h3>
+        </a>
+      </div>
+      <div class="swiper-pagination dots"></div>
+    </div>
+  </section>
+  <!--_____________________________________________________________________-->
+  <!--Offers image-->
+  <section class="banner">
+    <!--Offer text-->
+    <h4>Know more about NFTs</h4>
+    <h2>Up To <span> 50% Off</span> On Selected NFT Collection</h2>
+    <button id="explore">Explore More</button>
+  </section>
+  <!--_____________________________________________________________________-->
+  <!--NFT collectibles carousel using Swiper-->
+  <section class="category">
+    <!--Carousel Heading -->
+    <h2 class="heading">Our Immutable Collection</h2>
+    <!--Carousel slider -->
+    <div class="swiper category-slider">
+      <div class="swiper-wrapper">
+        <!--Icon1-->
+        <a href="collectibles.html" class="swiper-slide slide">
+          <img src="images/icons/icon6.png" alt="" class="icon">
+          <h3>NFTs</h3>
+        </a>
+        <!--Icon2-->
+        <a href="collectibles.html" class="swiper-slide slide">
+          <img src="images/icons/icon7.png" alt="" class="icon">
+          <h3>Batman</h3>
+        </a>
+        <!--Icon3-->
+        <a href="collectibles.html" class="swiper-slide slide">
+          <img src="images/icons/icon8.png" alt="" class="icon">
+          <h3>Superheros</h3>
+        </a>
+        <!--Icon4-->
+        <a href="collectibles.html" class="swiper-slide slide">
+          <img src="images/icons/icon9.png" alt="" class="icon">
+          <h3>Ironman</h3>
+        </a>
+        <!--Icon5-->
+        <a href="collectibles.html" class="swiper-slide slide">
+          <img src="images/icons/icon10.png" alt="" class="icon">
+          <h3>Collectibles</h3>
+        </a>
+      </div>
+      <!--swiper-pagination -->
+      <div class="swiper-pagination dots"></div>
+    </div>
+  </section>
+  <!--_____________________________________________________________________-->
+  <!--Newsletter Section-->
+  <section id="newsletter">
+    <!--Newsletter Text-->
+    <div class="newstext">
+      <h4>Sign Up For Newsletters</h4>
+      <p>
+        Get E-mail updates about our latest shop and
+        <span>special offers</span>
+      </p>
+    </div>
+    <!--Newsletter Form-->
+    <div class="form" id="formMail">
+      <button class="signUpBtn">Sign Up Now</button>
+    </div>
+  </section>
+  <!--_____________________________________________________________________-->
+  <!--Footer Section-->
+  <footer>
+    <!--Contact Column-->
+    <div class="col">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> 15,StationRoad,Dublin</p>
+      <p><strong>Phone:</strong> +353 896745231</p>
+      <p><strong>E-mail:</strong></p>
+      <p>immutable_collectibles@gmail.com</p>
+    </div>
+    <!--About Column-->
+    <div class="col">
+      <h4>Useful Links</h4>
+      <a href="#" onclick="openForm()">Sign up</a>
+      <a href="#" onclick="toggleTestimonials()">Testimonials</a>
+      <a href="#" onclick="openNAV()">SiteNav</a>
+    </div>
+    <!--My Account Column-->
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="#">Sign In</a>
+      <a href="shopping.html">View Cart</a>
+      <a href="shopping.html">My wishlist</a>
+      <a href="#">Help</a>
+    </div>
+    <!--Install Column-->
+    <div class="col install">
+      <div class="follow">
+        <!--Follow us icons-->
+        <h4>Follow Us</h4>
+        <div class="iconFooter">
+          <i class='bx bxl-facebook-square'></i>
+          <i class='bx bxl-twitter'></i>
+          <i class='bx bxl-instagram'></i>
+          <i class='bx bxl-pinterest'></i>
+          <i class='bx bxl-youtube'></i>
+        </div>
+      </div>
+      <p id="secure">Secured Payment Gateways</p>
+      <img src="images/pay/pay.png" alt="">
+    </div>
+
+    <div class="copyright">
+      <p><strong>©2023 Immutable Collectibles</strong></p>
+    </div>
+  </footer>
+  <!--__________________________________JQuery code for all buttons___________________________________-->
+
+  <script>
+
+    $('#shopNow').click(function () {
+      window.location.href = 'shopping.html';
+      return false;
+    });
+
+    $('#explore').click(function () {
+      window.location.href = 'portfolio.html';
+      return false;
+    });
+
+    $('.signUpBtn').click(function () {
+      window.location.href = 'collectibles.html';
+      return false;
+    });
+
+    $('.shut').click(function () {
+      window.location.href = 'shopping.html';
+      return false;
+    });
+
+    $('#bagIcon').click(function () {
+      window.location.href = 'shopping.html';
+      return false;
+    });
+  </script>
+
+
+  <!--_________________________________Swiper code__________________________________________________________________________-->
+  
+  <!--Reference - https://swiperjs.com/swiper-api-->
+  
+
+  <!--Swiper API Javascript-->
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".home-slider", {
+      loop: true,
+      spaceBetween: 20,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+    var swiper = new Swiper(".category-slider", {
+      loop: true,
+      spaceBetween: 20,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 2,
+        },
+        650: {
+          slidesPerView: 3,
+        },
+        768: {
+          slidesPerView: 4,
+        },
+        1024: {
+          slidesPerView: 5,
+        },
+      },
+    });
+    var swiper = new Swiper(".products-slider", {
+      loop: true,
+      spaceBetween: 20,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        550: {
+          slidesPerView: 2,
+        },
+        768: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      },
+    });
+  </script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    spaceBetween: 30,
+    centeredSlides: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+</script>
+</body>
+
+</html>

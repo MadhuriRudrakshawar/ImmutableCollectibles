@@ -1,0 +1,564 @@
+<!-- portfolio.html - Immutable Collectibles Website - Page 4
+      By Lisa Everard (Student ID - 22198598 ) - HDBC_JANBL
+
+      Continuous Assessment 2 - Web Design and Client Side Scripting 
+      /*======== Immutable Collectible Website =========*/
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>DC NFT PORTFOLIO TRACKER</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script  src="https://www.gstatic.com/charts/loader.js"></script>
+
+
+  <style>
+    .fakeimg {
+      height: 200px;
+      background: #aaa;
+    }
+  </style>
+
+  <!-- Link to external CSS sheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!--Icon Link-->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+
+</head>
+
+
+<body onload="hideDIVs();">
+  <!--NAVIGATION BAR-->
+  <div id="header">
+    <ul id="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shopping.html">Shop</a></li>
+      <li><a href="collectibles.html">Collectibles</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li id="lg-bag"><a href="#"><i class='bx bxs-shopping-bags' id="bagIcon"></i></a>
+      </li>
+      <li><a href="#" id="close"><i class='bx bx-x'></i></a>
+      </li>
+    </ul>
+  </div>
+  <div id="mobile">
+    <a href="#"><i class='bx bxs-shopping-bags'></i></a>
+    <i class='bx bx-menu' id="bar"></i>
+  </div>
+
+  <!--Name of the website-->
+  <header>
+    <div class="header-image"><img src="images/background/back1.png" alt="header banner"></div>
+    <div class="nameShift">
+      <h2>IMMUTABLE COLLECTIBLES</h2>
+    </div>
+  </header>
+
+
+  <!-- Start of design table for my portfolio -->
+
+  <div class="col-sm-12">
+    <a id="MyPortfolio_NAV">
+      <h2>My DC NFT Portfolio</h2>
+    </a>
+
+
+    <div class="table">
+      <div class="table-header">
+
+      </div>
+    </div>
+    <div class="table_section">
+      <table id="my-table">
+        <thead>
+          <tr id="table-header">
+            <th>No.</th>
+            <th>Thumbnail</th>
+            <th>NFT Name</th>
+            <th>Rarity</th>
+            <th>Quantity</th>
+            <th>Cost Price</th>
+            <th>Market Price</th>
+            <th id="market-values">Market Value</th>
+            <th>Gain Loss</th>
+            <th>Edit</th>
+
+            <!--<tr id="total-market-value">
+                             <th colspan="8">Total Market Value:</th>
+                             <th id="total-market-value"></th>
+                             <th><button onclick="calculateTotalMarketValue()">Calc Total MV</button>
+                             </th>
+                           </tr> -->
+        </thead>
+        <tr>
+          <td>1</td>
+          <td><img src="images/collectibles/Cowl1.jpg" alt="Cowl 1 Image"></td>
+          <td>Batcowl</td>
+          <td>Legendary</td>
+          <td><label for="quantity1"></label>
+            <input type="number" name="quantity" id="quantity1" min="0" max="20">
+          </td>
+
+          <td class="cost-price">300</td>
+          <td class="market-price">4000</td>
+
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><img src="images/collectibles/Cowl2.jpg" alt="Cowl 2 Image"></td>
+          <td>Batcowl</td>
+          <td>Common</td>
+          <td><label for="quantity2"></label>
+            <input type="number" name="quantity" id="quantity2" min="0" max="20">
+          </td>
+          <td class="cost-price">300</td>
+          <td class="market-price">2000</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><img src="images/collectibles/Cowl3.jpg" alt="Cowl 3 Image"></td>
+          <td>Batcowl</td>
+          <td>Uncommon</td>
+          <td><label for="quantity3"></label>
+            <input type="number" name="quantity" id="quantity3" min="0" max="20">
+          </td>
+          <td class="cost-price">300</td>
+          <td class="market-price">1000</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><img src="images/collectibles/Cowl4.jpg" alt="Cowl 4 Image"></td>
+          <td>Batcowl</td>
+          <td>Rare</td>
+          <td><label for="quantity4"></label>
+            <input type="number" name="quantity" id="quantity4" min="0" max="20">
+          </td>
+          <td class="cost-price">300</td>
+          <td class="market-price">300</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><img src="images/collectibles/Cowl5.jpg" alt="Cowl 5 Image"></td>
+          <td>Batcowl</td>
+          <td>Epic</td>
+          <td><label for="quantity5"></label>
+            <input type="number" name="quantity" id="quantity5" min="0" max="20">
+          </td>
+          <td class="cost-price">300</td>
+          <td class="market-price">5000</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td><img src="images/collectibles/TrickedOutTreat.jpg" alt="HQ Image 4"></td>
+          <td>Harley Quinn</td>
+          <td>Common</td>
+          <td><label for="quantity6"></label>
+            <input type="number" name="quantity" id="quantity6" min="0" max="20">
+          </td>
+          <td class="cost-price">0</td>
+          <td class="market-price">6</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td><img src="images/collectibles/WannaPlay.jpg" alt="HQ Image 3"></td>
+          <td>Harley Quinn</td>
+          <td>Uncommon</td>
+          <td><label for="quantity7"></label>
+            <input type="number" name="quantity" id="quantity7" min="0" max="20">
+          </td>
+          <td class="cost-price">0</td>
+          <td class="market-price">8</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td class="market-price">8</td>
+          <td><img src="images/collectibles/MyNewLove.jpg" alt="HQ Image 2"></td>
+          <td>Harley Quinn</td>
+          <td>Rare</td>
+          <td><label for="quantity8"></label>
+            <input type="number" name="quantity" id="quantity8" min="0" max="20">
+          </td>
+          <td class="cost-price">0</td>
+          <td class="market-price">11</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td><img src="images/collectibles/YoursTruly.jpg" alt="HQ Image 2"></td>
+          <td>Harley Quinn</td>
+          <td>Epic</td>
+          <td><label for="quantity9"></label>
+            <input type="number" name="quantity" id="quantity9" min="0" max="20">
+          </td>
+          <td class="cost-price">0</td>
+          <td class="market-price">77</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td><img src="images/collectibles/TheOneNOnly.jpg" alt="HQ Image 5"></td>
+          <td>Harley Quinn</td>
+          <td>Legendary</td>
+          <td><label for="quantity10"></label>
+            <input type="number" name="quantity" id="quantity10" min="0" max="20">
+          </td>
+          <td class="cost-price">0</td>
+          <td class="market-price">400</td>
+          <td class="market-value">
+            <button onclick="calculateMarketValue(this)">Calc MV</button>
+          </td>
+          <td class="gain-loss">
+
+          </td>
+          <td>
+
+            <button class="deletebutton" onclick="deleteRow(this)"><i class="fa-solid fa-trash"></i></button>
+          </td>
+        </tr>
+        <tr id="total-market-value">
+          <th colspan="8">Total Market Value:</th>
+          <th id="total-market-value-sum"></th>
+          <th><button onclick="calculateTotalMarketValue()" onmouseover="calculate()">Calc Total MV</button></th>
+        </tr>
+
+      </table>
+    </div>
+    <div class="pagination">
+      <div><i class="fa-solid fa-angles-left"></i></div>
+      <div><i class="fa-solid fa-chevron-left"></i></div>
+      <div>1</div>
+      <div>2</div>
+      <div><i class="fa-solid fa-chevron-right"></i></div>
+      <div><i class="fa-solid fa-angles-right"></i></div>
+    </div>
+  </div>
+  <!--_____________________________________________________________________-->
+
+  <!--Newsletter Section-->
+  <section id="newsletter">
+    <!--Newsletter Text-->
+    <div class="newstext">
+      <h4>Sign Up For Newsletters</h4>
+      <p>
+        Get E-mail updates about our latest shop and
+        <span>special offers</span>
+      </p>
+    </div>
+    <!--Newsletter Form-->
+    <div class="form" id="formMail">
+      <button class="signUpBtn">Sign Up Now</button>
+    </div>
+  </section>
+  <!--_____________________________________________________________________-->
+  <!--_____________________________________________________________________-->
+  <!--Footer Section-->
+  <footer>
+    <!--Contact Column-->
+    <div class="col">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> 15,StationRoad,Dublin</p>
+      <p><strong>Phone:</strong> +353 896745231</p>
+      <p><strong>E-mail:</strong></p>
+      <p>immutable_collectibles@gmail.com</p>
+    </div>
+    <!--About Column-->
+    <div class="col">
+      <h4>Useful Links</h4>
+      <a href="#" onclick="openForm()">Signup</a>
+      <a href="#" onclick="toggleTestimonials()">Testimonials</a>
+      <a href="#" onclick="openNAV()">SiteNAV</a>
+    </div>
+    <!--My Account Column-->
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="#">Sign In</a>
+      <a href="shopping.html">View Cart</a>
+      <a href="shopping.html">My wishlist</a>
+      <a href="#">Help</a>
+    </div>
+    <!--Install Column-->
+    <div class="col install">
+      <div class="follow">
+        <!--Follow us icons-->
+        <h4>Follow Us</h4>
+        <div class="iconFooter">
+          <i class='bx bxl-facebook-square'></i>
+          <i class='bx bxl-twitter'></i>
+          <i class='bx bxl-instagram'></i>
+          <i class='bx bxl-pinterest'></i>
+          <i class='bx bxl-youtube'></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p><strong>©2023 Immutable Collectibles</strong></p>
+    </div>
+  </footer>
+
+  <!-- ******************************* -->
+  <!-- A button to open and close the testimonials -->
+  <!-- ******************************* -->
+
+  <a href="#" onclick="openForm()">Signup</a>
+  <!-- The form -->
+
+  <div class="form-popup" id="myForm">
+    <form action="mailto:x22198598@student.ncirl.ie" method="get" enctype="text/plain" class="form-container">
+      <div id="form_container">
+        <div class ="form_image">
+          <img src="images/background/orderform_bg.jpg" alt="Art by Edizkan">
+        </div>
+
+        <div class="form_text">
+          <h2>Sign up form</h2>
+
+          <select name="youpick" id="pick" class="pick" onchange="alertMessage(this);">
+            <option value="option1" id="option1" selected>
+              Sign up for product alerts
+            </option>
+            <option value="option2" id="option2">
+              Sign up for price tracker
+            </option>
+            <option value="both" id="both">Both</option>
+          </select>
+          <br>
+          <span><label for="email"><b>Email:</b></label>
+            <input type="text" placeholder="Enter Email" class="mytextbox" name="email" id="email" required ></span>
+          <br>
+          <span><label for="fname"><b>First Name:</b></label>
+            <input type="text" placeholder="Enter First Name" class="mytextbox" id="fname" name="fname"
+              required ></span>
+          <br>
+          <span><label for="lname"><b>Last Name:</b></label>
+            <input type="text" placeholder="Enter Last Name" id="lname" class="mytextbox" name="lname"
+              required ></span>
+          <br>
+
+          <button type="submit" class="btn sub">Submit</button>
+          <button type="button" class="btn cancel" onclick="closeForm()">
+            Close
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!--create and event listener to launch the testimonials when the link is clicked, the default setting is off -->
+
+
+  <div id="testimonials" style="display: none">
+    <h2>Testimonials</h2>
+
+    <!--also add a 2nd function to the event listener, when close is selected the default setting is returned -->
+
+    <button onclick="toggleTestimonials()">Close</button>
+    <h6>Lisa, Meath</h6>
+    <div id="star">
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+    </div>
+    <p>
+      "I used to spend hundreds of dollars on physical collectibles, but
+      ever since I started using this app, I've been able to satisfy my
+      collecting addiction without breaking the bank. The variety of digital
+      collectibles available is amazing!"
+    </p>
+    <br>
+    <h6>Madhuri, Dublin</h6>
+    <div class="star-rating">
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+    </div>
+    <p>
+      "I never thought I'd be interested in collecting digital items, but
+      this app changed my mind. It's so convenient to have my entire
+      collection in one place, and I love the social aspect of being able to
+      connect with other collectors."
+    </p>
+    <br >
+    <h6>Nomana, Dublin</h6>
+    <div class="star-rating">
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+    </div>
+    <p>
+      "As someone who travels frequently, it's been tough to keep up with my
+      physical collectibles. This app has been a lifesaver! I can continue
+      building my collection even when I'm on the go."
+    </p>
+    <br >
+    <h6>Hamilton, Dublin</h6>
+    <div class="star-rating">
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+    </div>
+    <p>
+      "I've always been hesitant to purchase physical collectibles because
+      of the fear of damage or loss. With this app, I don't have to worry
+      about that anymore. My digital collection is safe and sound, and I can
+      access it from anywhere."
+    </p>
+    <br >
+    <h6>Alan, Dublin</h6>
+    <div class="star-rating">
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+      <span class="fa-solid fa-star"></span>
+    </div>
+    <p>
+      "I've been using this app for a few months now, and I'm blown away by
+      the quality of the collectibles. The attention to detail is
+      incredible, and I've been able to add some really unique pieces to my
+      collection."
+    </p>
+  </div>
+
+  <!-- ******************************* -->
+  <!-- A hyperlink to open the popup signin/signup form -->
+  <!-- ******************************* -->
+  <!--Prompts the siteNAV popup to open-->
+  <!--LINK MOVED TO OTHER AREA OF FOOTER UNDER USEFUL LINKS-->
+
+  <div id="siteNAV" style="display: none">
+    <h2>Site Navigation</h2>
+    <!--close button within the siteNAV popup-->
+    <button onclick="toggleSiteNAV()">Close</button>
+    <div>
+      <p><a href="index.html">Home Page</a></p>
+      <p><a href="#Harley_Quinn_NAV">Harley Quinn</a></p>
+      <p><a href="#Batcowls_NAV">Batcowls</a></p>
+      <p><a href="#Superman_NAV">Superman Comic</a></p>
+      <p><a href="#Login_NAV">Login Form</a></p>
+      <p><a href="collectibles.html">Collectibles</a></p>
+      <p><a href="shopping.html">Merchansise</a></p>
+      <p><a href="portfolio.html">My Portfolio</a></p>
+    </div>
+  </div>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script  src="https://www.gstatic.com/charts/loader.js"></script>
+
+
+
+
+
+
+  <!-- Link to external JavaScript sheet -->
+  <script  src="js/portfolio_collectibles.js.js"></script>
+
+</body>
